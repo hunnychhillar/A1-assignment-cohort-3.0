@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%; 
+    background-color: antiquewhite; 
+}
+
+header{
+    height: 12%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+header .left{
+    font-size: 25px;
+    transform: translateX(120%);
+}
+header .left h2{
+    font-weight: 200;
+}
+
+header .center{
+    display: flex;
+    gap: 55px;
+}
+header .right{
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    transform: translateX(-30%);
+}
+header .right i{
+    font-size: 30px;
+}
+
+main{
+    height: 64%;
+    width: 100%;
+    display: flex;
+    padding-left: 40px;
+    padding-top: 40px;
+    
+
+    
+}
+
+main .left{
+    gap: 30px;
+    height: 100%;
+    width: 40%;
+    padding-left: 130px;
+}
+
+main .left .top{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+main .left .middle{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.middle h1 {
+    font-size: 75px;
+    font-weight: 300;
+    line-height: 60px;
+}
+
+.middle p img{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+}
+
+main .right{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 25px;
+    
+}
+
+main .right .first{
+    font-size: 30px;
+    transform: translateX(120%) rotate(-90deg);
+}
+main .right .second{
+    position: relative;
+    transform: translateX(-10%);
+}
+
+main .right .second img{
+    height: 100%;
+    width: 500px;
+    border-radius: 20px;
+}
+
+main .right .second .mark1{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 260px;
+}
+
+main .right .second .mark1 .price{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+main .right .second .mark1 .rating{
+    background-color: white;
+    width: 150px;
+    padding: 10px;
+    right: 50px;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+main .right .second .bag{
+    position: absolute;
+    left: 400px;
+    bottom: 30px;
+    background-color: olivedrab;
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+main .right .third{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 10px;
+    
+}
+
+.third img{
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+}
+
+footer {
+    height: 24%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer .left{
+    height: 100%;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+    gap: 25px;
+    transform: translateX(35%);
+}
+
+footer .left .feature{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .left .feature i{
+    font-size: 30px;
+    color: olivedrab;
+}
+
+footer .right{
+    height: 55%;
+    width: 60%;
+    margin: 270px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+    gap: 35px;
+    border: 1px solid black ;
+}
+
+footer .right .service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .right .service i{
+    font-size: 35px;
+    color: olivedrab;
+}
